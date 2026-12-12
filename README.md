@@ -1,5 +1,7 @@
 # Swin Transformer for Image Classification and Reconstruction
 
+**87.63% test accuracy · 100 classification epochs · 20 reconstruction epochs**
+
 ## Project Overview
 
 This project implements a hierarchical Swin Transformer trained from scratch on the CIFAR-10 dataset for image classification and image reconstruction.
@@ -87,7 +89,7 @@ The experiment also highlights the trade-off between classification accuracy and
 ## Repository Contents
 
 - [Implementation Notebook](swin-transformer.ipynb)
-- [Complete Project Report](Project_Report.pdf)
+- [Complete Project Report](NamraNoor-231980046-report.pdf)
 
 ## How to Run
 
